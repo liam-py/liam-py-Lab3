@@ -89,6 +89,18 @@ export default function Home() {
           />
           Go to nextjs.org →
         </a>
+        <a href="https://bu.edu"
+           target="_blank"
+           rel="noopener noreferrer">
+          <Image
+            aria-hidden
+            src="/globe.svg"
+            alt="Globe icon"
+            width={16}
+            height={16}
+          />
+        </a>
+        Go to bu.edu →
       </footer>
     </div>
   );
